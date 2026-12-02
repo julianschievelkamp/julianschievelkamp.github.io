@@ -1,4 +1,4 @@
-export const languageData = {
+export const contentData = {
     header: {
         title: "Projects",
         links: [

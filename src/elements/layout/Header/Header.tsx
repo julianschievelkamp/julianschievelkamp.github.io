@@ -1,10 +1,10 @@
-import { languageData } from "data/languageData";
+import { contentData } from "data/contentData";
 import Headline from "elements/components/Headline/Headline";
 
 import ContactLine from "./ContactLine/ContactLine";
 import { Contact, StyledHeader } from "./Header.styles";
 
-const { title, links, impressum } = languageData.header;
+const { title, links, impressum } = contentData.header;
 
 const Header = () => (
     <StyledHeader>
